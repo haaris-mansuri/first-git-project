@@ -1,0 +1,243 @@
+header{
+  background-color:lightblue;
+  text-align:center;
+  border:5px solid blue;
+  border-radius:5px;
+  padding:50px;
+  margin:5px;
+  text-align:center;
+}
+nav {
+  background-color: #2c3e50;
+  padding: 2px;
+}
+nav ul{
+  list-style-type: none;
+  display: flex ;
+  justify-content:center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+nav ul li a{
+  color: #fff;
+  text-decoration: none;
+  margin: 0 15px;
+  list-style-type: none;
+  font-weight: bold;
+  
+}
+.gc-section{
+  background-color:    #e6f5fc  ;
+  padding: 3rem 2rem;
+  box-shadow:0 0 30px rgba(0,0,0,0.2);
+  border-radius: 8px;
+}
+
+.gc-section h2{
+  color: #3498db;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+.gc-section input, .gc-section textarea {
+  border-radius: 4px;
+  border: 2px solid #3498db;
+  padding: 0.5rem;
+  margin-bottom: 1 rem;
+}
+.gc-section button{
+  background-color: #3498db;
+  color: #333;
+  border-radius: 4px;
+  width: 200px;
+  transition: background-color 1.5s ease;
+  cursor:pointer;
+}
+
+.gc-section button:hover {
+  background-color: blue
+  
+}
+#admin-login {
+  display : none;
+}
+
+#user-messages {
+  display: none;
+}
+.sendbtn{
+  display: flex;
+  justify-content: left;
+   
+}
+
+#your-name, #your-email {
+  margin-left: 50px;
+}
+nav ul li a:hover{
+  color: #28d1f7;
+  border: 2px;
+  border-style: solid;
+  border-color: #28f7e7;
+  border-radius: 6px;
+  padding: 2px;
+}
+  
+  
+ .gc-section h2:hover{
+  color: #28d1f7;
+  
+}
+h1:hover{
+    color: #28d1f7;
+  
+}
+#toggle-btn {
+  position: fixed;
+  top:20px;
+  right: 20px;
+  background-color: black;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 1.5s ease;
+}
+
+#toggle-btn:hover{
+  background-color:#3498db;
+}
+
+
+
+.dark-mode{
+  background-color: #34495c;
+  /*color:#3e3b40;*/
+  color:black;
+}
+
+.dark-mode header{
+  background-color: #34455e;
+  color: white;
+}
+
+.dark-mode nav{
+  background-color: #555;
+}
+header{
+  background-color:lightblue;
+  text-align:center;
+  border:5px solid blue;
+  border-radius:5px;
+  padding:50px;
+  margin:5px;
+  text-align:center;
+}
+nav {
+  background-color: #2c3e50;
+  padding: 2px;
+}
+nav ul{
+  list-style-type: none;
+  display: flex ;
+  justify-content:center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+nav ul li a{
+  color: #fff;
+  text-decoration: none;
+  margin: 0 15px;
+  list-style-type: none;
+  font-weight: bold;
+  
+}
+.gc-section{
+  background-color:    #e6f5fc  ;
+  padding: 3rem 2rem;
+  box-shadow:0 0 30px rgba(0,0,0,0.2);
+  border-radius: 8px;
+}
+
+.gc-section h2{
+  color: #3498db;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+.gc-section input, .gc-section textarea {
+  border-radius: 4px;
+  border: 2px solid #3498db;
+  padding: 0.5rem;
+  margin-bottom: 1 rem;
+}
+.gc-section button{
+  background-color: #3498db;
+  color: #333;
+  border-radius: 4px;
+  width: 200px;
+  transition: background-color 1.5s ease;
+  cursor:pointer;
+}
+
+.gc-section button:hover {
+  background-color: blue
+  
+}
+#admin-login {
+  display : none;
+}
+
+#user-messages {
+  display: none;
+}
+.sendbtn{
+  display: flex;
+  justify-content: left;
+   
+}
+
+#your-name, #your-email {
+  margin-left: 50px;
+}
+nav ul li a:hover{
+  color: #28d1f7;
+  border: 2px;
+  border-style: solid;
+  border-color: #28f7e7;
+  border-radius: 6px;
+  padding: 2px;
+}
+  
+  
+ .gc-section h2:hover{
+  color: #28d1f7;
+  
+}
+h1:hover{
+    color: #28d1f7;
+  
+}
+#toggle-btn {
+  position: fixed;
+  top:20px;
+  right: 20px;
+  background-color: black;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 1.5s ease;
+}
+
+#toggle-btn:hover{
+  background-color:#3498db;
+}
+
+
+
+.dark-mode {
+  background-color: #121212;
+  color: rgb(29, 150, 163);
+}
+
